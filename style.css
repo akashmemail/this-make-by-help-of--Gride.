@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: cursive;
+  text-transform: capitalize;
+  max-width: 100%;
+  min-height: 100vh;
+  /* padding: 20px; */
+}
+
+.gride-subcontenar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.gride-card1 {
+  background-color: #ffd25a;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+.gride-card1 h3 {
+  font-size: 4rem;
+  color: #fff;
+  font-weight: normal;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+.gride-card1 img {
+  display: grid;
+  grid-column: auto;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.gride-card1 h4 {
+  font-size: 1rem;
+  color: #fff;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.gride-subcard {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.gride-card2 {
+  background-color: #03bdc7;
+  color: #fff;
+
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.gride-card2 h2 {
+  font-size: 2rem;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 200px;
+}
+.gride-card3 {
+  background-color: #fe6783;
+
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+}
+.gride-card3 h2 {
+  font-size: 2rem;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 200px;
+}
+.gride-card4 {
+  background-color: #9c3fff;
+  color: #fff;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.gride-card4 h2 {
+  font-size: 2rem;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 200px;
+}
+.gride-card5 {
+  background-color: #ff9b35;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+}
+.gride-card5 h2 {
+  font-size: 2rem;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 200px;
+}
+.gride-card6 {
+  background-color: #581fb0;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+}
+.gride-card6 h2 {
+  font-size: 1.5rem;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 200px;
+}
+.gride-card7 {
+  background-color: #fdd334;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+}
+.gride-card7 h2 {
+  font-size: 1.9rem;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 205px;
+}
+@media (max-width: 768) {
+  .gride-subcontenar {
+    grid-column: 1/2;
+  }
+  .gride-card1 {
+    grid-column: 1/4;
+  }
+}
